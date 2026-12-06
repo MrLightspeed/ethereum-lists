@@ -21,6 +21,7 @@ const whitelist = [
   'dist',
   'generateCSV.js',
   'generateMasterFile.js',
+  'generateSolMasterFile.js',
   'generateMissingTokenListFromIcons.js',
   'node_modules',
   'package-lock.json',
@@ -32,7 +33,8 @@ const whitelist = [
   'validateObject.js',
   '.vscode',
   'utils.js',
-  'checkMissingLinks.js'
+  'checkMissingLinks.js',
+  'generateFromCoingecko.js'
 ];
 
 function checkDirectory() {
